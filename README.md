@@ -1,7 +1,7 @@
 # Spanner Engine: First Person
 
 ## Opinion
-You are a creator. And as a creator, you deserve the freedom to create. To bring your worlds to life, you need the right brushes - and Hammer Engine: First Person is your canvas and toolkit.
+You are a creator. And as a creator, you deserve the freedom to create. To bring your worlds to life, you need the right brushes - and Spanner Engine: First Person is your canvas and toolkit.
 Be free. Build without limits.
 
 ## Join Our Community
